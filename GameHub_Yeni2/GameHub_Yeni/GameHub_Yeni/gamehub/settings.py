@@ -35,8 +35,6 @@ INSTALLED_APPS = [
     'gamehub',
     'accounts',
     'kategoriler',
-    'oyuncu_ilanlari',
-    'oyun_degerlendirme',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
